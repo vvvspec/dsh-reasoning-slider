@@ -1,4 +1,4 @@
-# dsh-reasoning-slider
+# better-reasoning-slider
 
 [中文版](./README.zh.md)
 
@@ -24,13 +24,13 @@ The slider writes through the same per-session `ModelDirectory` as the official 
 ### From GitHub (recommended)
 
 ```sh
-dsh plugin --profile web add github:vvvspec/dsh-reasoning-slider
+dsh plugin --profile web add github:vvvspec/better-reasoning-slider
 ```
 
 Or with a full URL:
 
 ```sh
-dsh plugin --profile web add https://github.com/vvvspec/dsh-reasoning-slider
+dsh plugin --profile web add https://github.com/vvvspec/better-reasoning-slider
 ```
 
 Restart `dsh web` after installing.
@@ -38,7 +38,7 @@ Restart `dsh web` after installing.
 ### Local development
 
 ```sh
-dsh plugin --profile web add file:/absolute/path/to/dsh-reasoning-slider
+dsh plugin --profile web add file:/absolute/path/to/better-reasoning-slider
 ```
 
 Restart `dsh web`.

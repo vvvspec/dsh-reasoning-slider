@@ -1,4 +1,4 @@
-# dsh-reasoning-slider
+# better-reasoning-slider
 
 [English](./README.md)
 
@@ -24,13 +24,13 @@ DeepSeek Harness WebUI 插件：把输入框底部的模型/推理能力下拉�
 ### 从 GitHub 安装（推荐）
 
 ```sh
-dsh plugin --profile web add github:vvvspec/dsh-reasoning-slider
+dsh plugin --profile web add github:vvvspec/better-reasoning-slider
 ```
 
 或者使用完整地址：
 
 ```sh
-dsh plugin --profile web add https://github.com/vvvspec/dsh-reasoning-slider
+dsh plugin --profile web add https://github.com/vvvspec/better-reasoning-slider
 ```
 
 安装后重启 `dsh web`。
@@ -38,7 +38,7 @@ dsh plugin --profile web add https://github.com/vvvspec/dsh-reasoning-slider
 ### 本地开发安装
 
 ```sh
-dsh plugin --profile web add file:/绝对路径/dsh-reasoning-slider
+dsh plugin --profile web add file:/绝对路径/better-reasoning-slider
 ```
 
 安装后重启 `dsh web`。

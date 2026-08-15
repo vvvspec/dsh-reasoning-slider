@@ -1,14 +1,14 @@
 {
-  "name": "dsh-reasoning-slider",
+  "name": "better-reasoning-slider",
   "version": "1.0.7",
   "description": "DeepSeek Harness WebUI plugin: official-style composer model trigger with a floating reasoning-effort slider popup",
   "type": "module",
   "main": "index.js",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/vvvspec/dsh-reasoning-slider.git"
+    "url": "git+https://github.com/vvvspec/better-reasoning-slider.git"
   },
-  "homepage": "https://github.com/vvvspec/dsh-reasoning-slider#readme",
+  "homepage": "https://github.com/vvvspec/better-reasoning-slider#readme",
   "exports": {
     ".": "./index.js",
     "./client": "./lib/client.js",
