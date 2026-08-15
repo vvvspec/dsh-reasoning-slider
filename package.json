@@ -1,35 +1,41 @@
 {
-    "name":  "dsh-reasoning-slider",
-    "version":  "1.0.7",
-    "description":  "DeepSeek Harness WebUI plugin: official-style composer model trigger with a floating reasoning-effort slider popup",
-    "type":  "module",
-    "main":  "index.js",
-    "exports":  {
-                    ".":  "./index.js",
-                    "./client":  "./lib/client.js",
-                    "./cordis.patch.yml":  "./cordis.patch.yml",
-                    "./package.json":  "./package.json"
-                },
-    "files":  [
-                  "index.js",
-                  "lib/client.js",
-                  "cordis.patch.yml",
-                  "README.md",
-                  "LICENSE"
-              ],
-    "license":  "MIT",
-    "dsh":  {
-                "client":  {
-                               "platform":  "web",
-                               "inject":  [
-                                              "@deepseek-ai/dsh-client-locale",
-                                              "@deepseek-ai/dsh-client-runtime",
-                                              "@deepseek-ai/dsh-api-remotes",
-                                              "@deepseek-ai/dsh-client-ui-model-selection"
-                                          ]
-                           },
-                "bundle":  {
-                               "patch":  "./cordis.patch.yml"
-                           }
-            }
+  "name": "dsh-reasoning-slider",
+  "version": "1.0.7",
+  "description": "DeepSeek Harness WebUI plugin: official-style composer model trigger with a floating reasoning-effort slider popup",
+  "type": "module",
+  "main": "index.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vvvspec/dsh-reasoning-slider.git"
+  },
+  "homepage": "https://github.com/vvvspec/dsh-reasoning-slider#readme",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./lib/client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "lib/client.js",
+    "cordis.patch.yml",
+    "README.md",
+    "README.zh.md",
+    "LICENSE"
+  ],
+  "license": "MIT",
+  "dsh": {
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-runtime",
+        "@deepseek-ai/dsh-api-remotes",
+        "@deepseek-ai/dsh-client-ui-model-selection"
+      ]
+    },
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
 }

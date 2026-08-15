@@ -1,35 +1,70 @@
 # dsh-reasoning-slider
 
-DeepSeek Harness WebUI plugin.
+[中文版](./README.zh.md)
 
-Replaces the composer's official model/effort dropdown seat with a compact,
-beautified control:
+A DeepSeek Harness WebUI plugin that replaces the composer's model/effort dropdown with a compact, theme-aware control:
 
-- model name pill with a lightweight model picker
-- **reasoning effort as a slider** with tick labels (e.g. low / high / max)
+- **Model picker** — click the model pill to switch models.
+- **Reasoning effort slider** — drag to adjust effort (e.g. low / high / max) with visible tick nodes on the track.
 
-The slider writes through the same per-session `ModelDirectory` as the
-official `@deepseek-ai/dsh-client-ui-model-selection` plugin, so the `/model`
-popup and the composer stay consistent.
+The slider writes through the same per-session `ModelDirectory` as the official `@deepseek-ai/dsh-client-ui-model-selection` plugin, so the `/model` popup and the composer stay consistent.
+
+## Features
+
+- Official-style composer trigger: model name + current effort + chevron.
+- Floating popup that stays inside the viewport.
+- Model groups and descriptions from the existing model directory.
+- Reasoning effort as a continuous slider with snap-to-node behavior.
+- Nodes are rendered directly on the slider track and align with the thumb.
+- Theme adaptive: uses DSH design tokens (`--dsw-specific-menu`, `--dsw-alias-*`, `--dsw-shadow-lv3`), so it follows light/dark Harness themes.
+- No configuration file needed.
 
 ## Install
 
-Add the package as a profile dependency and bundle:
+### From GitHub (recommended)
 
-```json
-{
-  "dependencies": {
-    "dsh-reasoning-slider": "file:../path/to/dsh-reasoning-slider"
-  },
-  "dsh": {
-    "profile": {
-      "bundles": ["dsh-reasoning-slider"]
-    }
-  }
-}
+```sh
+dsh plugin --profile web add github:vvvspec/dsh-reasoning-slider
 ```
 
-Restart Harness after installing.
+Or with a full URL:
+
+```sh
+dsh plugin --profile web add https://github.com/vvvspec/dsh-reasoning-slider
+```
+
+Restart `dsh web` after installing.
+
+### Local development
+
+```sh
+dsh plugin --profile web add file:/absolute/path/to/dsh-reasoning-slider
+```
+
+Restart `dsh web`.
+
+## Usage
+
+1. Open the Harness WebUI.
+2. In the composer, click the model pill (e.g. the current model name).
+3. A popup opens with:
+   - The model list (grouped by provider).
+   - The **Reasoning** slider below the model list.
+4. Drag the slider thumb to the desired effort level.
+   - The thumb snaps to the nearest available node when you release.
+   - The selected effort is written to the current session and stays consistent with `/model`.
+
+## How it works
+
+- The plugin shadows the official `conversation.input.model` slot.
+- It uses the same `modelDirectories` service as the official model selector.
+- The slider maps a 0–1000 draft range to the model's available `reasoning.efforts` list.
+- On release, it commits the nearest effort through `ModelDirectory.select()`.
+
+## Requirements
+
+- DeepSeek Harness Web profile.
+- A model that exposes `reasoning.efforts` to see the slider. Models without reasoning efforts still show the model picker.
 
 ## License
 
