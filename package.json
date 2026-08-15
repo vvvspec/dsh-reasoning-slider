@@ -1,7 +1,7 @@
 {
   "name": "dsh-reasoning-slider",
-  "version": "1.0.0",
-  "description": "DeepSeek Harness WebUI plugin: turns the model reasoning-effort selector into a beautified slider in the composer",
+  "version": "1.0.1",
+  "description": "DeepSeek Harness WebUI plugin: official-style composer model trigger with a floating reasoning-effort slider popup",
   "type": "module",
   "main": "index.js",
   "exports": {
