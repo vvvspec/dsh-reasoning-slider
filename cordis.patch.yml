@@ -1,0 +1,5 @@
+# dsh-reasoning-slider bundle layer.
+# Shadows the official composer model seat with the slider variant.
+- insert:
+    - id: reasoning-slider
+      name: dsh-reasoning-slider
